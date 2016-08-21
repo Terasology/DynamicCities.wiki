@@ -4,4 +4,4 @@ Region entities and extracting relevant features of the terrain while preserving
 
 # The search for eden
 
-Where do place settlements
+Where to place settlements
