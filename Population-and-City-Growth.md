@@ -1,0 +1,2 @@
+Here you find some hints on how the underlying system decides when a settlements will grow and how the population affects that.
+Also, relevant techniques to retrieve and manipulate the population are discussed. 
